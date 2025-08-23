@@ -10,6 +10,8 @@
   },
   "dependencies": {
     "@clerk/nextjs": "^6.31.4",
+    "@clerk/themes": "^2.4.13",
+    "@heroui/navbar": "^2.2.22",
     "@prisma/client": "^6.14.0",
     "next": "15.5.0",
     "react": "19.1.0",
